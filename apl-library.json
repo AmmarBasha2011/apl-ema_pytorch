@@ -1,20 +1,20 @@
 {
-  "name": "ema_pytorch",
-  "package": "ema-pytorch",
-  "version": "1.0.0",
-  "title": "مكتبة ema_pytorch — مكتبة ema_pytorch للغة APL للغة APL",
-  "description": "مكتبة ema_pytorch للغة APL. كلمات عربية للغة APL تلف حزمة ema_pytorch.",
-  "entry": "ema_pytorch_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ema-pytorch"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ema_pytorch"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ema_pytorch"
+ "name": "ema_pytorch",
+ "package": "ema-pytorch",
+ "version": "1.0.0",
+ "title": "مكتبة ema_pytorch للغة APL",
+ "description": "مكتبة ema_pytorch للغة APL. كلمات عربية للغة APL تلف حزمة ema_pytorch.",
+ "entry": "ema_pytorch_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ema-pytorch"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ema_pytorch"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ema_pytorch"
 }
